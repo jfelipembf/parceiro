@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Imagens Promocionais</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header style="display: flex; align-items: center; gap: 24px; padding: 24px; background-color: #0f172a; border-radius: 8px; margin-bottom: 32px;">
+            <img src="Neo_Logo_B.svg" alt="Gestão NEO" style="height: 60px; object-fit: contain; filter: brightness(0) invert(1);" onerror="this.style.display='none';">
+            <div>
+                <h1 style="margin: 0; font-size: 28px; color: #ffffff;">Parceiro Gestão NEO</h1>
+                <p style="margin: 4px 0 0 0; color: #94a3b8; font-size: 15px;">Gerador Automático de Imagens Promocionais</p>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <div class="input-group">
+                    <label for="companyName">Nome da Empresa</label>
+                    <input type="text" id="companyName" placeholder="Ex: Minha Empresa">
+                </div>
+
+                <div class="input-group">
+                    <label for="phoneNumber">Telefone</label>
+                    <input type="text" id="phoneNumber" placeholder="Ex: (11) 99999-9999">
+                </div>
+
+                <div class="input-group">
+                    <label for="logoUpload">Logo (Imagem c/ Fundo Transparente)</label>
+                    <div class="file-upload">
+                        <input type="file" id="logoUpload" accept="image/*">
+                        <div class="upload-btn">Escolher Logo</div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="whatsappMessage">Texto para Envio</label>
+                    <textarea id="whatsappMessage" rows="4" style="width: 100%; border-radius: 6px; padding: 10px; border: 1px solid #cbd5e1; font-family: Inter, sans-serif; resize: vertical;" placeholder="A academia [Academia] agora é parceira oficial gestão NEO..."></textarea>
+                    <button id="sendWhatsappBtn" class="btn primary" style="background-color: #25D366; border-color: #25D366; margin-top: 10px; width: 100%;">Enviar pelo WhatsApp Web</button>
+                </div>
+
+                <div class="actions">
+                    <button id="generateBtn" class="btn primary">Gerar Prévias</button>
+                    <button id="downloadAllBtn" class="btn secondary" disabled>Baixar Todas</button>
+                </div>
+            </aside>
+
+            <main class="preview-area">
+                <div class="canvas-container">
+                    <h3>Template 1</h3>
+                    <canvas id="canvas1"></canvas>
+                    <button class="download-single" data-canvas="canvas1">Baixar</button>
+                </div>
+                <div class="canvas-container">
+                    <h3>Template 2</h3>
+                    <canvas id="canvas2"></canvas>
+                    <button class="download-single" data-canvas="canvas2">Baixar</button>
+                </div>
+                <div class="canvas-container">
+                    <h3>Template 3</h3>
+                    <canvas id="canvas3"></canvas>
+                    <button class="download-single" data-canvas="canvas3">Baixar</button>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
