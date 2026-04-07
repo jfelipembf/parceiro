@@ -72,6 +72,9 @@ function drawCanvas(index, bgImgPath) {
             canvas.width = bgImg.width;
             canvas.height = bgImg.height;
             
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+            
             // Desenha o fundo
             ctx.drawImage(bgImg, 0, 0);
             
